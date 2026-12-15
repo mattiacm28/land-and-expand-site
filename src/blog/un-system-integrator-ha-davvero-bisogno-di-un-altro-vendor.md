@@ -12,7 +12,7 @@ og_image: /assets/uploads/Più vendor, più business_.png
 cta_title: Vuoi approfondire la tua situazione?
 refs: []
 related: []
-published: false
+published: true
 ---
 
 Quando un produttore tecnologico cerca di sviluppare il proprio mercato, una delle prime attività è individuare nuovi partner commerciali.
